@@ -1,3 +1,16 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.venv/
+__pycache__/
+pretrained_weights/
+*.pt
+*.pth
+*.pth.tar
+*.mp4
+*.MP4
+*.mov
+*.MOV
+my_clips/
+*.csv
+*.zip
